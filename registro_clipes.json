@@ -3303,7 +3303,15 @@
       "canal": "camarim.kpop",
       "url": "https://github.com/poisonb9/Modo-Futuro/releases/download/clipes-10-2026/2026-10-02_04_nota88_WONHEE_DO_ILLIT_ENCANTA_BASTIDORES_COM_ESTILO_FUTEBOLISTA_short_9x16.mp4",
       "criado_em": "2026-10-02T21:03:58+00:00",
-      "postagens": []
+      "postagens": [
+        {
+          "origem": "buffer",
+          "quando": "2026-12-05T19:53:03.000Z",
+          "canal": "camarim.kpop",
+          "detalhe": "WONHEE DO ILLIT ENCANTA BASTIDORES COM ESTILO FUTEBOLISTA",
+          "plataforma": "tiktok"
+        }
+      ]
     },
     "de0825a9cf35bdd702e7d672f2ea1980cad1b9cb31a681b7b0b097fe952919dd": {
       "arquivo": "2026-10-02_05_nota85_MINJU_DO_ILLIT_VIRA_ALVO_DE_BRINCADEIRA_POR_CAUSA_DO_LOOK_short_9x16.mp4",

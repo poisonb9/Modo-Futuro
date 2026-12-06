@@ -1,5 +1,5 @@
 {
-  "medido_em": "2026-12-06T07:16:22",
+  "medido_em": "2026-12-06T16:59:26",
   "janela_dias": 7,
   "canais": {
     "(sem canal)": {
@@ -75,16 +75,21 @@
       "melhores_recentes": []
     },
     "camarim.kpop": {
-      "posts": 84,
+      "posts": 85,
       "views": 0,
       "mediana_views": 0,
-      "reacoes": 9926,
+      "reacoes": 9936,
       "comentarios": 79,
       "shares": 133,
       "engajamento_pct": 0.0,
-      "posts_recentes": 0,
+      "posts_recentes": 1,
       "views_recentes": 0,
-      "melhores_recentes": []
+      "melhores_recentes": [
+        {
+          "views": 0,
+          "titulo": "WONHEE DO ILLIT ENCANTA BASTIDORES COM ESTILO FUTEBOLISTA\n\nW"
+        }
+      ]
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "medido_em": "2026-12-08T07:34:48",
+  "medido_em": "2026-12-08T20:16:14",
   "janela_dias": 7,
   "canais": {
     "(sem canal)": {
@@ -75,16 +75,20 @@
       "melhores_recentes": []
     },
     "camarim.kpop": {
-      "posts": 85,
+      "posts": 86,
       "views": 0,
       "mediana_views": 0,
-      "reacoes": 9948,
+      "reacoes": 10047,
       "comentarios": 79,
       "shares": 133,
       "engajamento_pct": 0.0,
-      "posts_recentes": 1,
+      "posts_recentes": 2,
       "views_recentes": 0,
       "melhores_recentes": [
+        {
+          "views": 0,
+          "titulo": "WONHEE DO ILLIT ENCANTA BASTIDORES COM ESTILO FUTEBOLISTA Wo"
+        },
         {
           "views": 0,
           "titulo": "WONHEE DO ILLIT ENCANTA BASTIDORES COM ESTILO FUTEBOLISTA\n\nW"

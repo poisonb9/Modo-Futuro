@@ -2,13 +2,13 @@
  "frente": [
   "truque.importado",
   "camarim.kpop",
-  "semanestesia.pod",
   "atefalhar",
+  "semanestesia.pod",
   "cozinha.importada",
   "achadinhos.instantaneos",
   "fatura.chora",
   "achadinhototal",
   "modofuturo"
  ],
- "porque": "vigia_postagem: fila curta (< 1 dia agendado) -> truque.importado camarim.kpop semanestesia.pod atefalhar cozinha.importada achadinhos.instantaneos fatura.chora achadinhototal"
+ "porque": "vigia_postagem: fila curta (< 1 dia agendado) -> truque.importado camarim.kpop atefalhar"
 }

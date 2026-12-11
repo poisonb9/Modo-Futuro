@@ -3159,7 +3159,15 @@
       "canal": "camarim.kpop",
       "url": "https://github.com/poisonb9/Modo-Futuro/releases/download/clipes-10-2026/2026-10-02_01_nota95_J-HOPE_do_BTS_usa_2_aneis_de_ioga_nas_pernas_enquanto_come_e_short_9x16.mp4",
       "criado_em": "2026-10-02T20:41:15+00:00",
-      "postagens": []
+      "postagens": [
+        {
+          "origem": "buffer",
+          "quando": "2026-12-11T05:12:06.000Z",
+          "canal": "camarim.kpop",
+          "detalhe": "J-HOPE do BTS usa 2 anéis de ioga nas pernas enquanto come em LA",
+          "plataforma": "tiktok"
+        }
+      ]
     },
     "fb16791d25dc18d6ab4a40d55acc952032a27b52dacbfd6ce02bc4975d20a446": {
       "arquivo": "2026-10-02_02_nota93_J-HOPE_do_BTS_flagra_1_robo_de_entrega_autonomo_nas_ruas_de_short_9x16.mp4",

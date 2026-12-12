@@ -1,5 +1,5 @@
 {
-  "medido_em": "2026-12-11T20:43:01",
+  "medido_em": "2026-12-12T10:58:21",
   "janela_dias": 7,
   "canais": {
     "(sem canal)": {
@@ -75,14 +75,14 @@
       "melhores_recentes": []
     },
     "camarim.kpop": {
-      "posts": 86,
+      "posts": 87,
       "views": 0,
       "mediana_views": 0,
-      "reacoes": 10047,
+      "reacoes": 10109,
       "comentarios": 79,
       "shares": 133,
       "engajamento_pct": 0.0,
-      "posts_recentes": 2,
+      "posts_recentes": 3,
       "views_recentes": 0,
       "melhores_recentes": [
         {
@@ -92,6 +92,10 @@
         {
           "views": 0,
           "titulo": "WONHEE DO ILLIT ENCANTA BASTIDORES COM ESTILO FUTEBOLISTA\n\nW"
+        },
+        {
+          "views": 0,
+          "titulo": "J-HOPE do BTS usa 2 anéis de ioga nas pernas enquanto come e"
         }
       ]
     }
